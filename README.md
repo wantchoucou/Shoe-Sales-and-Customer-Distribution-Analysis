@@ -12,3 +12,5 @@ Analysis of 1,000 shoe sales records from 2025 by product, price, country and sa
 
 ## Note
 Differences between segments were not statistically significant.
+The dataset is not included
+It is published in Tableau https://public.tableau.com/shared/75KPT8WF9?:display_count=n&:origin=viz_share_link
